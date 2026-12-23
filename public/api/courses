@@ -1,0 +1,7 @@
+[
+  { "id": "101", "title": "React Fundamentals", "level": "Beginner", "category": "Development" },
+  { "id": "102", "title": "JavaScript Advanced", "level": "Advanced", "category": "Development" },
+  { "id": "103", "title": "CSS Mastery", "level": "Intermediate", "category": "Design" },
+  { "id": "104", "title": "TypeScript Essentials", "level": "Intermediate", "category": "Development" },
+  { "id": "105", "title": "Data Analysis", "level": "Beginner", "category": "Data" }
+]

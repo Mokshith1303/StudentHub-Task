@@ -1,0 +1,6 @@
+[
+  { "id": "201", "title": "React Components", "course": "React Fundamentals", "due": "2026-01-30", "points": 100 },
+  { "id": "202", "title": "Async JavaScript", "course": "JavaScript Advanced", "due": "2026-02-03", "points": 100 },
+  { "id": "203", "title": "Responsive Grid", "course": "CSS Mastery", "due": "2026-02-08", "points": 50 },
+  { "id": "204", "title": "TypeScript Refactor", "course": "TypeScript Essentials", "due": "2026-02-12", "points": 75 }
+]
